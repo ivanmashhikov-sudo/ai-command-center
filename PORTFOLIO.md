@@ -13,7 +13,7 @@ I design and build practical digital products for creator operations, business w
 
 | Project | What it is | Status / visibility |
 |---|---|---|
-| [Creator Hunter](https://vezde-creator-hunter-pilot.vercel.app) | Independent multi-company creator sourcing CRM. Designed around a shared creator catalogue, company workspaces, source attribution, pipeline statuses, filters and exports. | Deployed pilot; private product context. Integrations such as automated TikTok/Backstage discovery and live spreadsheet sync are not presented as completed. |
+| Creator Hunter (private project; demo link not published) | Independent multi-company creator sourcing CRM. Designed around a shared creator catalogue, company workspaces, source attribution, pipeline statuses, filters and exports. | Deployed pilot; private product context. Integrations such as automated TikTok/Backstage discovery and live spreadsheet sync are not presented as completed. |
 | [Bublik Delivery](https://github.com/ivanmashhikov-sudo/bublik-project) | Food delivery web application with an admin area. Repository documents React, TypeScript, Supabase/PostgreSQL, Edge Functions, maps and payment integration. | Public code repository. |
 | [Bublik Menu Builder](https://github.com/ivanmashhikov-sudo/bublik-menu-builder) | Web application project for menu-building workflows. | Public code repository; feature details are being documented. |
 | [AI Command Center](https://github.com/ivanmashhikov-sudo/ai-command-center) | Browser-based command-center interface for organizing specialist workspaces and operational workflows. | Public code repository / prototype. |
